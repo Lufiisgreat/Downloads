@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Simple Web Proxy (Pages)</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="loading" class="overlay">
+    <div class="spinner"></div>
+  </div>
+  <main>
+    <h1>Simple Web Proxy</h1>
+    <form id="go" action="/functions/fetch" method="get">
+      <input id="url" name="url" type="text" placeholder="https://example.com" required />
+      <button type="submit">Go</button>
+    </form>
+    <p>Enter a full URL and click Go. Navigation is handled by the proxy.</p>
+  </main>
+  <script>
+    document.getElementById('go').addEventListener('submit', () => {
+      document.getElementById('loading').style.display = 'flex';
+    });
+  </script>
+</body>
+</html>

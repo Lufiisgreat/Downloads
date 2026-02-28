@@ -1,0 +1,12 @@
+name = "web-proxy-worker"
+main = "worker.js"
+type = "javascript"
+env = "production"
+
+[build]
+command = "npm install"
+
+[[kv_namespaces]]
+# option to configure later for caching or storage
+binding = "CACHE"
+id = ""
